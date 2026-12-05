@@ -19,9 +19,13 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) on your device. Optimized for iPhone 15 Pro.
 
+## Deployment
+
+Live at [draw.jeremyfrisch.org](https://draw.jeremyfrisch.org), a static export on Cloudflare Workers. Merging to `main` deploys it. See [DEPLOYMENT.md](DEPLOYMENT.md).
+
 ## Tech Stack
 
-- **Next.js** (App Router)
+- **Next.js** (App Router, static export)
 - **React Three Fiber** + **Three.js** for the 3D museum
 - **Fabric.js** for the drawing canvas
 - **Dexie** (IndexedDB) for local drawing storage

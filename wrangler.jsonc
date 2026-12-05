@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "draw-lines",
+  "account_id": "4aa4dc8bfeeeacfe7e284620753b9a75",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": "out",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}
